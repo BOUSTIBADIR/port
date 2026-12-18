@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+           <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certification">Certification</a></li>
+            <li><a href="#portfolio">Portolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+           </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+    <h1>Welcome!</h1>
+    <p>to Bustan ibadir Portfolio</p>
+    <a href="galeri.html" class="gallery-button">
+    Capture Moments →
+    </a>
+    </section>
+
+    <section id="about" class="container">
+        <h2>About Me</h2>
+        <div class="about-card">
+            <div class="about-image">
+                <img src="image/WhatsApp Image 2026-11-27 at 22.51.40.jpeg" alt="Foto Profil">
+            </div>
+            <div class="about-text"> <p>Halo, saya Bustan Ibadir Rahman saya adalah calon programmer UI/UX, yang ingin menuangkan idenya ke sebuah applikasi atau wesite agar orang-orang pun bisa melihat apa yang saya inginkan.
+                <br>dan untuk applikasi dan website yang ingin saya buat itu antara lain:
+                <br>1. website portofolio (ini salah satu website yang berhasil saya buat)
+                <br>2. website untuk membantu diet (untuk orang-orang gemuk)
+                <br>3. applikasi (belum kepikiran)
+            </p>
+        </div>
+        </div>
+    </section>
+    
+    <section id="skills" class="container">
+        <h2>Skills / Applications</h2>
+        <div class="skills-grid">
+
+            <article class="skill-item">
+                <img src="image/microsoft_visual_studio_code_macos_bigsur_icon_189957.webp">
+                <p>VS Code untuk pembuatan projek.</p>
+            </article>
+
+            
+            <article class="skill-item">
+                <img src="image/unnamed (1).png">
+                <p>Figma untuk perancangan UI/UX website dan aplikasi mobile.</p>
+            </article>
+
+            
+            <article class="skill-item">
+                <img src="image/logo-github-32afc.webp">
+                <p>GitHub untuk manajemen kode dan kolaborasi.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="certification" class="container">
+        <h2>Certificates</h2>
+        <div class="cert-grid">
+
+            <article class="cert-card">
+                <img src="image/Screenshot 2026-11-26 153448.png" alt="Sertifikat1">
+                <p>Introduction to Cloud Computing</p>
+            </article>
+
+            <article class="cert-card">
+                <img src="image/Screenshot 2026-11-26 153352.png" alt="Sertifikat2">
+                <p>Pengenalan Kolaborasi Menggunakan Tools Gratis Penyimpanan berbasis Cloud</p>
+            </article>
+
+            <article class="cert-card" alt="Sertifikat3">
+                <img src="image/Screenshot 2026-11-26 153600.png">
+                <p>Pengenalan Hak Atas Kekayaan Dalam Intelektual (HAKI) Dalam Perlindungan Karya Dan Inovasi Digital</p>
+            </article>
+
+            <article class="cert-card" alt="Sertifikat4">
+                <img src="image/first sertifikat.jpg">
+                <p>Hour Of Code Minecraft</p>
+            </article>
+
+            <article class="cert-card" alt="Sertifikat4">
+                <img src="image/Screenshot 2026-11-26 153654.png">
+                <p>Hour Of Code Minecraft part two</p>
+            </article>
+            
+
+        </div>
+    </section>
+    <section id="portfolio" class="container">
+        <h2>Portfolio &amp; Designs</h2>
+        <div class="portfolio-showcase">
+        <p>Kumpulan proyek desain UI/UX aplikasi mobile dan poster digital.</p>
+        <a href="https://jurnalku.smkwikrama.sch.id/explore/12611532?tab=portfolio" class="btn-secondary">Lihat Selengkapnya</a>
+        </div>
+        </section>
+        
+        <section id="contact" class="container">
+        <h2>Contact</h2>
+        <form class="contact-form">
+        <input type="text" placeholder="Nama" required>
+        <input type="email" placeholder="Alamat Email" required>
+        <textarea rows="5" placeholder="Pesan Anda..." required></textarea>
+        <button type="submit">Kirim Pesan</button>
+        </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p> Bustan Ibadir portofolio <a href="https://www.instagram.com/bus_tan12/"
+   target="_blank"
+   rel="noopener noreferrer">
+   <h1>Into My Instagram →</h1>
+    </footer>
+
+<!-- <script>
+    const pageBody = document.body;
+    let isNavigating = false;
+
+    // Efek saat halaman baru dibuka
+    pageBody.classList.add("page-enter");
+
+    requestAnimationFrame(function() {
+        pageBody.classList.add("page-ready");
+    });
+
+    // Efek saat berpindah halaman
+    document.addEventListener("click", function(event) {
+        const link = event.target.closest("a[href]");
+
+        if (!link || event.defaultPrevented || isNavigating) return;
+
+        if (
+            event.button !== 0 ||
+            event.ctrlKey ||
+            event.metaKey ||
+            event.shiftKey ||
+            event.altKey ||
+            link.target === "_blank" ||
+            link.hasAttribute("download")
+        ) return;
+
+        const destination = new URL(link.href);
+
+        // Abaikan link menuju website lain
+        if (destination.origin !== window.location.origin) return;
+
+        // Abaikan link yang hanya menuju bagian halaman yang sama
+        if (destination.pathname === window.location.pathname) return;
+
+        event.preventDefault();
+        isNavigating = true;
+
+        pageBody.classList.remove("page-enter", "page-ready");
+        pageBody.classList.add("page-leave");
+
+        setTimeout(function() {
+            window.location.href = destination.href;
+        }, 400);
+    });
+</script> -->
+
+</body>
+</html>

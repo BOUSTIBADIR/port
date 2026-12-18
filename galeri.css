@@ -1,0 +1,305 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.gallery-body {
+    background-color: #fffaf1;
+    background-image:
+        radial-gradient(circle at 10% 15%, #ffd9b8 0 65px, transparent 66px),
+        radial-gradient(circle at 90% 35%, #dce3ff 0 90px, transparent 91px),
+        radial-gradient(circle at 15% 80%, #d9f0df 0 75px, transparent 76px),
+        radial-gradient(circle at 85% 90%, #ffe6a8 0 85px, transparent 86px),
+        radial-gradient(#d9d3c7 0.8px, transparent 0.8px);
+
+    background-size: auto, auto, auto, auto, 23px 23px;
+    background-attachment: fixed;
+}
+
+/* =========================
+   GALLERY HEADING
+========================= */
+
+.gallery-heading {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+.gallery-intro {
+    position: relative;
+    padding: 45px 20px 30px;
+}
+
+.gallery-label {
+    display: inline-block;
+    background: #ffcf58;
+    border: 2px solid #25253a;
+    border-radius: 30px;
+    padding: 7px 17px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    transform: rotate(-3deg);
+}
+
+.gallery-intro h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(38px, 6vw, 58px);
+    font-weight: 900;
+    margin: 22px 0 5px;
+    color: #25253a;
+    letter-spacing: -2px;
+}
+
+.gallery-intro h1 span {
+    color: #5268e8;
+}
+
+.gallery-subtitle {
+    font-size: 19px;
+    font-weight: 800;
+    color: #ff985c;
+    margin-top: 8px;
+    transform: rotate(-2deg);
+}
+
+.gallery-description {
+    font-size: 14px;
+    color: #747487;
+    margin-top: 12px;
+}
+
+/* Dekorasi judul */
+
+.gallery-intro::before {
+    content: "✦";
+    position: absolute;
+    top: 45px;
+    left: 12%;
+    font-size: 45px;
+    color: #ff985c;
+    transform: rotate(-15deg);
+}
+
+.gallery-intro::after {
+    content: "✷";
+    position: absolute;
+    top: 65px;
+    right: 13%;
+    font-size: 48px;
+    color: #a58bea;
+    transform: rotate(15deg);
+}
+
+/* =========================
+   PHOTO GRID
+========================= */
+
+.gallery-grid {
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto 60px;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: start;
+}
+
+.gallery-card {
+    width: 100%;
+    margin: 0;
+    padding: 8px;
+    background: white;
+    border: 2px solid #222;
+    border-radius: 12px;
+    box-shadow: 4px 4px 0 #222;
+    transition: transform 0.25s;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 190px;
+    display: block;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* =========================
+   LIGHTBOX PHOTO
+========================= */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(20, 20, 30, 0.92);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 15px 0;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox-image-wrap {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox-image-wrap img {
+    max-width: 90%;
+    max-height: 55vh;
+    object-fit: contain;
+    border: 3px solid white;
+    border-radius: 12px;
+    animation: zoomPhoto 0.25s ease;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    width: 36px;
+    height: 36px;
+    background: white;
+    color: #222;
+    border: 2px solid #222;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* =========================
+   PHOTO DESCRIPTION
+========================= */
+
+.photo-info {
+    width: 100%;
+    max-width: 480px;
+    background: #fff3c4;
+    color: #222;
+    padding: 17px 22px;
+    border: 2px solid #222;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -4px 0 #222;
+    font-family: 'Comic Neue', cursive;
+    animation: slideUp 0.35s ease;
+}
+
+.photo-tag {
+    display: inline-block;
+    background: #ffcf70;
+    padding: 5px 10px;
+    border: 1px solid #222;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.photo-info h2 {
+    font-family: 'Comic Neue', cursive;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 10px 0 5px;
+}
+
+.photo-info p {
+    font-family: 'Comic Neue', cursive;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0;
+    color: #555;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes zoomPhoto {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* =========================
+   PAGE TRANSITION
+========================= */
+
+body {
+    opacity: 1;
+    transition: opacity 0.4s ease;
+}
+
+body.page-enter:not(.page-ready),
+body.page-leave {
+    opacity: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-intro::before {
+        left: 2%;
+        font-size: 28px;
+    }
+
+    .gallery-intro::after {
+        right: 2%;
+        font-size: 30px;
+    }
+
+    .gallery-intro h1 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 500px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}

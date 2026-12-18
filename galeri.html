@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Gallery - Bustan</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="galeri.css">
+<style>
+    .gallery-grid {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 25px !important;
+    }
+</style>
+</head>
+
+<body class="gallery-body">
+
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                 <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#certification">Certification</a></li>
+                <li><a href="index.html#portfolio">Portfolio</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="gallery-heading">
+            <span class="gallery-label">WELCOME TO</span>
+
+            <h2>My litle Gallery</h2>
+
+        </section>
+
+        <section class="container">
+
+
+<div class="gallery-heading gallery-intro">
+    <span class="gallery-label"> LITTLE CORNER </span>
+
+    <h1>Captured <span>Moments.</span></h1>
+
+    <p class="gallery-subtitle">
+        (touch a photo!!)
+    </p>
+
+    <p class="gallery-description">
+        Kumpulan poto bersama teman-teman.
+    </p>
+</div>
+
+<div class="gallery-grid">
+    <article class="gallery-card gallery-large">
+        <a href="image/WhatsApp Image 2026-10-28 at 20.17.20.jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-10-28 at 20.17.20.jpeg" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <a href="image/WhatsApp Image 2026-10-28 at 20.17.15.jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-10-28 at 20.17.15.jpeg" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <a href="image/WhatsApp Image 2026-10-28 at 20.17.21 (1).jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-10-28 at 20.17.21 (1).jpeg" alt="Foto bersama teman">
+        </a>
+    
+    </article>
+
+    <article class="gallery-card gallery-large">
+        <a href="image/WhatsApp Image 2026-10-28 at 20.17.21.jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-10-28 at 20.17.21.jpeg" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <a href="image/WhatsApp Image 2026-10-28 at 20.17.22 (3).jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-10-28 at 20.17.22 (3).jpeg" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <a href="image/WhatsApp Image 2026-10-28 at 20.17.22.jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-10-28 at 20.17.22.jpeg" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card gallery-large">
+        <a href="image/Screenshot 2026-11-28 120434.png" target="_blank">
+            <img src="image/Screenshot 2026-11-28 120434.png" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <a href="image/Screenshot 2026-11-28 115704.png" target="_blank">
+            <img src="image/Screenshot 2026-11-28 115704.png" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <a href="image/Screenshot 2026-11-28 115436.png" target="_blank">
+            <img src="image/Screenshot 2026-11-28 115436.png" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card gallery-large">
+        <a href="image/WhatsApp Image 2026-11-28 at 17.21.57.jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-11-28 at 17.21.57.jpeg" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <a href="image/WhatsApp Image 2026-11-28 at 17.08.54.jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-11-28 at 17.08.54.jpeg" alt="Foto bersama teman">
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <a href="image/WhatsApp Image 2026-11-28 at 17.08.54 (1).jpeg" target="_blank">
+            <img src="image/WhatsApp Image 2026-11-28 at 17.08.54 (1).jpeg" alt="Foto bersama teman">
+        </a>
+    </article>
+    
+</div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>FUN MODE</p>
+    </footer>
+
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="closeLightbox">×</button>
+
+    <div class="lightbox-image-wrap">
+        <img src="" alt="Foto kenangan" id="lightboxImage">
+    </div>
+
+    <div class="photo-info">
+        <span class="photo-tag">PESING💡</span>
+        <h2 id="photoTitle"></h2>
+        <p id="photoDescription"></p>
+    </div>
+</div>
+
+<!-- <script>
+    const galleryImages = document.querySelectorAll(".gallery-card img");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+    const closeButton = document.getElementById("closeLightbox");
+    const photoTitle = document.getElementById("photoTitle");
+    const photoDescription = document.getElementById("photoDescription");
+
+    const photoStories = [
+        {
+            title: "SERIUS!!",
+            description: "meramal bola pendidikan"
+        },
+        {
+            title: "BODYGUARD",
+            description: "tiba-tiba menjadi bodyguard kanda"
+        },
+        {
+            title: "KEJEPIT",
+            description: "kesempatan dalam kesempitan"
+        },
+        {
+            title: "BACK SUN",
+            description: "ditelan matahari senja"
+        },
+        {
+            title: "CROCODILE AYEBROWS",
+            description: "alis manja yang tertera"
+        },
+        {
+            title: "MOLKER",
+            description: "melongo keren"
+        },
+        {
+            title: "SUASANA SWARALOKA",
+            description: "menerima kabar bahagia"
+        },
+        {
+            title: "OM-OM GANTENG",
+            description: "sini sama om, ssst, hai kamu"
+        },
+        {
+            title: "ACDC",
+            description: "acu denyan ciemilioalioliano"
+        },
+        {
+            title: "GGS",
+            description: "Ganteng Galak Serius"
+        },
+        {
+            title: "PICK",
+            description: "Pada Imut Cute"
+        },
+        {
+            title: "OLD MONEY",
+            description: "jangan ngantuk atuh Farhan"
+        },
+       
+        
+    ];
+
+    galleryImages.forEach(function(image, index) {
+        image.addEventListener("click", function(event) {
+            event.preventDefault();
+
+            const story = photoStories[index];
+
+            lightboxImage.src = image.src;
+            photoTitle.textContent = story.title;
+            photoDescription.textContent = story.description;
+
+            lightbox.classList.add("active");
+        });
+    });
+
+    closeButton.addEventListener("click", function() {
+        lightbox.classList.remove("active");
+    });
+
+    lightbox.addEventListener("click", function(event) {
+        if (event.target === lightbox) {
+            lightbox.classList.remove("active");
+        }
+    });
+</script>
+
+
+<script>
+    const pageBody = document.body;
+    let isNavigating = false;
+
+    // Efek saat halaman baru dibuka
+    pageBody.classList.add("page-enter");
+
+    requestAnimationFrame(function() {
+        pageBody.classList.add("page-ready");
+    });
+
+    // Efek saat berpindah halaman
+    document.addEventListener("click", function(event) {
+        const link = event.target.closest("a[href]");
+
+        if (!link || event.defaultPrevented || isNavigating) return;
+
+        if (
+            event.button !== 0 ||
+            event.ctrlKey ||
+            event.metaKey ||
+            event.shiftKey ||
+            event.altKey ||
+            link.target === "_blank" ||
+            link.hasAttribute("download")
+        ) return;
+
+        const destination = new URL(link.href);
+
+        // Abaikan link menuju website lain
+        if (destination.origin !== window.location.origin) return;
+
+        // Abaikan link yang hanya menuju bagian halaman yang sama
+        if (destination.pathname === window.location.pathname) return;
+
+        event.preventDefault();
+        isNavigating = true;
+
+        pageBody.classList.remove("page-enter", "page-ready");
+        pageBody.classList.add("page-leave");
+
+        setTimeout(function() {
+            window.location.href = destination.href;
+        }, 400);
+    });
+</script> -->
+
+</body>
+</html>
